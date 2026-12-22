@@ -3,6 +3,7 @@
 #include <unistd.h>
 #include <string.h>
 #include <inttypes.h>
+#include <endian.h>
 
 #include "disk.h"
 #include "filesystem.h"
